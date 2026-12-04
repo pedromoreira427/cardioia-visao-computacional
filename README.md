@@ -92,6 +92,10 @@ Abra http://127.0.0.1:5000. Para a API:
 curl -F "imagem=@prototipo/amostras/<arquivo>.png" http://127.0.0.1:5000/api/classificar
 ```
 
+## 🎥 Vídeo
+
+[Apresentação no YouTube (3 min 31 s)](https://youtu.be/eUtgESwpdZM): pré-processamento, comparação entre a CNN do zero e a ResNet18, Grad-CAM e o protótipo Flask funcionando.
+
 ## 🗃 Dados e créditos
 
 - NIH ChestX-ray14: Wang, X. et al., CVPR 2017. Imagens do NIH Clinical Center.
