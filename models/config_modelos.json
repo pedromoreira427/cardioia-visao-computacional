@@ -1,0 +1,70 @@
+{
+  "media_treino": 0.49589410424232483,
+  "desvio_treino": 0.24738189578056335,
+  "tamanho": 128,
+  "limiares": {
+    "cnn_simples": 0.6414999961853027,
+    "resnet18_transfer": 0.4018999934196472
+  },
+  "metricas_teste": {
+    "CNN do zero": {
+      "limiar": 0.6415,
+      "acuracia": 0.843213058419244,
+      "precisao": 0.6602658788774003,
+      "recall": 0.7680412371134021,
+      "especificidade": 0.868270332187858,
+      "f1": 0.710087370929309,
+      "auc_roc": 0.907598319969454,
+      "vp": 447.0,
+      "fp": 230.0,
+      "fn": 135.0,
+      "vn": 1516.0
+    },
+    "ResNet18 (transfer)": {
+      "limiar": 0.4019,
+      "acuracia": 0.7697594501718213,
+      "precisao": 0.5279805352798054,
+      "recall": 0.7457044673539519,
+      "especificidade": 0.7777777777777778,
+      "f1": 0.6182336182336182,
+      "auc_roc": 0.8483622851249591,
+      "vp": 434.0,
+      "fp": 388.0,
+      "fn": 148.0,
+      "vn": 1358.0
+    }
+  },
+  "metricas_teste_completo": {
+    "CNN do zero": {
+      "limiar": 0.6415,
+      "acuracia": 0.853,
+      "precisao": 0.124,
+      "recall": 0.768,
+      "especificidade": 0.855,
+      "f1": 0.213,
+      "auc_roc": 0.902,
+      "vp": 447.0,
+      "fp": 3167.0,
+      "fn": 135.0,
+      "vn": 18684.0
+    },
+    "ResNet18 (transfer)": {
+      "limiar": 0.4019,
+      "acuracia": 0.773,
+      "precisao": 0.081,
+      "recall": 0.746,
+      "especificidade": 0.773,
+      "f1": 0.145,
+      "auc_roc": 0.847,
+      "vp": 434.0,
+      "fp": 4953.0,
+      "fn": 148.0,
+      "vn": 16898.0
+    }
+  },
+  "epocas": {
+    "cnn": 15,
+    "resnet_cabeca": 4,
+    "resnet_finetuning": 8
+  }
+}
