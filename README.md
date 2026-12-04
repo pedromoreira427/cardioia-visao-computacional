@@ -70,7 +70,7 @@ cardioia-visao-computacional/
 
 ## 🔧 Como executar
 
-**No Google Colab:** [![Parte 1 no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pedromoreira427/cardioia-visao-computacional/blob/main/notebooks/01_preprocessamento.ipynb) Parte 1 · [![Parte 2 no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pedromoreira427/cardioia-visao-computacional/blob/main/notebooks/02_cnn_classificacao.ipynb) Parte 2 (com GPU no Colab o treino leva poucos minutos). A primeira célula clona o repositório e o notebook 01 baixa o dataset (1,4 GB). Rode o 01 e depois o 02.
+**No Google Colab:** [![Parte 1 no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pedromoreira427/cardioia-visao-computacional/blob/main/notebooks/01_preprocessamento.ipynb) Parte 1 · [![Parte 2 no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pedromoreira427/cardioia-visao-computacional/blob/main/notebooks/02_cnn_classificacao.ipynb) Parte 2 (o código roda em CPU; o treino completo leva cerca de 1 hora). A primeira célula clona o repositório e o notebook 01 baixa o dataset (1,4 GB). Rode o 01 e depois o 02.
 
 **Localmente (Python 3.11):**
 
